@@ -8,7 +8,7 @@ If you're a homeowner, here's how you might use CabinetQuote:
 
 As a contractor/cabinetmaker, your journey is similar:
 
-1.Visit the site and register for an account with your email address and a password.
+1. Visit the site and register for an account with your email address and a password.
 2. Browse projects and find ones you'd like to quote.
 3. Submit quotes for one or more projects.
 4. Respond the messages from homeowners.
